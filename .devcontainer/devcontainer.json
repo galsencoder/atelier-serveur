@@ -1,0 +1,35 @@
+{
+  "name": "Galsen Code : Le serveur du lycée",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [
+    4321
+  ],
+  "portsAttributes": {
+    "4321": {
+      "label": "Atelier",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "otherPortsAttributes": {
+    "onAutoForward": "silent"
+  },
+  "postAttachCommand": {
+    "atelier": "npm start"
+  },
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "serveur/suspects.sh"
+      ]
+    },
+    "vscode": {
+      "settings": {
+        "files.autoSave": "off",
+        "chat.disableAIFeatures": true,
+        "workbench.secondarySideBar.defaultVisibility": "hidden",
+        "git.openRepositoryInParentFolders": "never",
+        "workbench.startupEditor": "none"
+      }
+    }
+  }
+}

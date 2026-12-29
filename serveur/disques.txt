@@ -1,0 +1,6 @@
+Filesystem     1024-blocks      Used Available Capacity Mounted on
+/dev/sda2         51343840  21854908  26849276      45% /
+/dev/sda1           523248      6220    517028       2% /boot/efi
+/dev/sdb1        103081248  93803936   4018848      96% /srv/photos
+/dev/sdc1        206292968 185663671  10127220      90% /srv/cours
+tmpfs              1633024      1740   1631284       1% /run

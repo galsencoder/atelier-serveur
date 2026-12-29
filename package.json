@@ -1,0 +1,14 @@
+{
+  "name": "atelier-serveur",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Galsen Code : rendre sûrs les scripts Bash d'un serveur de lycée.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node atelier/serveur.js",
+    "verifier": "node atelier/verifier.js"
+  }
+}
